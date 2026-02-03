@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Desktop Organizer",
+  "version": "0.1.0",
+  "description": "AI 帮你分析并整理本地文件夹",
+
+  "action": {
+    "default_popup": "popup.html"
+  },
+
+  "background": {
+    "service_worker": "background.js"
+  },
+
+  "permissions": [],
+
+  "host_permissions": [
+    "https://dashscope.aliyuncs.com/*"
+  ]
+}
